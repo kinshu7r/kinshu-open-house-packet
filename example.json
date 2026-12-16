@@ -1,0 +1,17 @@
+{
+  "title": "Harbor Court open house",
+  "address": "14 Example Avenue, Sample City",
+  "timezone": "America/New_York",
+  "starts": "2026-12-19T13:00:00-05:00",
+  "ends": "2026-12-19T15:00:00-05:00",
+  "facts": {
+    "registration": {
+      "value": "No registration required",
+      "approved": true
+    },
+    "parking": {
+      "value": "Confirm driveway access",
+      "approved": false
+    }
+  }
+}
