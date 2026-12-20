@@ -22,3 +22,31 @@ Provide `title`, `address`, `timezone`, `starts`, `ends`, and a `facts` object. 
 Upload the individual skill ZIP in Claude under Customize → Skills. Enable the skill and ask it to perform the workflow described in SKILL.md. Running the bundled script requires a Claude environment with code execution.
 
 Original implementation for Kinshu.ai. Runtime uses the Python standard library. The data and files stay local when the command is run locally.
+
+## Example result
+
+Run `python3 scripts/run.py example.json` from the repository root. The included sample produces this output.
+
+```json
+{
+  "public_brief": {
+    "title": "Harbor Court open house",
+    "address": "14 Example Avenue, Sample City",
+    "timezone": "America/New_York",
+    "starts": "2026-12-19T13:00:00-05:00",
+    "ends": "2026-12-19T15:00:00-05:00",
+    "starts_utc": "2026-12-19T18:00:00+00:00",
+    "facts": {
+      "registration": "No registration required"
+    }
+  },
+  "needs_confirmation": [
+    "parking",
+    "accessibility",
+    "access_instructions",
+    "contact"
+  ]
+}
+```
+
+[Report a problem or propose a change](CONTRIBUTING.md)
